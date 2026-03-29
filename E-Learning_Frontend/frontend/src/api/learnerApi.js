@@ -28,4 +28,5 @@ export const learnerApi = {
   getNotifications: () => unwrap(client.get('/learner/notifications')),
   getRecommendations: () => unwrap(client.get('/learner/recommendations')),
   runReminders: () => unwrap(client.post('/learner/reminders/run-check'))
+  
 };
